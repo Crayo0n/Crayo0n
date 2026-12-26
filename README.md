@@ -1,108 +1,114 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mauricio Rodriguez Molina</h1>
-<h3 align="center">Full Stack Developer | Ingeniero en Sistemas Computacionales en Formación.</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=Crayo0n">
-    <img src="https://komarev.com/ghpvc/?username=Crayo0n&label=Profile%20views&color=00FFFF&style=flat-square" alt="Crayo0n's profile views" />
-  </a>
-</p>
+# Mauricio Rodríguez Molina
 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2c0M3dodDcxeWU2M3pmbWI1YjI5ams0amdobHNmemJ5bnR6bXl5NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" alt="Banner" width="100%" />
+**Ingeniero en Sistemas Computacionales en Formación · Desarrollador Full Stack**
 
-## 📌 About Me
-- I'm currently learning Ingeniería de Datos en Google Cloud y Diseño UX Avanzado.
-- I'm looking to collaborate on: Proyectos de desarrollo Full Stack y soluciones tecnológicas innovadoras.
-- I'm looking for help with: Arquitecturas escalables en la nube y optimización de bases de datos.
+Diseño y construyo APIs REST escalables, aplicaciones web/móviles multiplataforma y sistemas distribuidos/IoT con **Python**, **TypeScript**, **PHP** y **Docker**.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mauricio-rodriguez-314774379)
+[![Email](https://img.shields.io/badge/Email-mauricio28rd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mauricio28rd@gmail.com)
+![Ubicación](https://img.shields.io/badge/Ubicaci%C3%B3n-M%C3%A9xico-2E7D32?style=for-the-badge)
 
-## 🧠 My Focus Areas
-- Desarrollo Web Full Stack
-- Ingeniería de Datos y Cloud
-- Diseño de Sistemas y UI/UX
+</div>
 
+---
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/Crayo0n">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Crayo0n&cache_seconds=7200&layout=compact&theme=prussian&border_radius=10" alt="Crayo0n's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Crayo0n&theme=prussian&hide_border=true&cache_seconds=86400" alt="Crayo0n's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Crayo0n&theme=prussian&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Mauricio Rodriguez Molina's GitHub Trophies" />
-</p>
+## Sobre mí
 
+Estudiante de **Ingeniería en Sistemas Computacionales** enfocado en el desarrollo **Full Stack**, arquitectura de servicios y soluciones tecnológicas aplicadas a problemas reales:
 
-## 🛠️ Languages & Tools
+- **Backend & APIs:** diseño de servicios REST con **FastAPI**, **Flask** y **Laravel**, autenticación **JWT**, control de acceso por roles (**RBAC**), transacciones en **PostgreSQL/MySQL** y pruebas automatizadas con **Pytest**.
+- **Web & Móvil:** aplicaciones multiplataforma con **React Native (Expo + TypeScript)** e interfaces administrativas/BI responsivas con **Tailwind CSS**.
+- **Sistemas Distribuidos, IoT & Visión Artificial:** mensajería en tiempo real (**MQTT**, **ZeroMQ**), detección de personas con **YOLOv8 / OpenCV**, balanceo con **HAProxy** y observabilidad con **Prometheus & Grafana**.
+- **Aprendizaje actual:** Ingeniería de Datos en **Google Cloud**, arquitecturas escalables en la nube y diseño de sistemas.
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />
+---
 
-</p>
+## Proyectos Destacados
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" />
+| Proyecto | Descripción y Arquitectura | Stack Principal | CI |
+| :--- | :--- | :--- | :---: |
+| **[BarberiaIoT](https://github.com/Crayo0n/BarberiaIoT)** | Plataforma de domótica IoT y seguridad inteligente: sensores y actuadores con **Arduino UNO + ESP-01** vía **MQTT**, streaming de video en tiempo real (**YOLOv8 + ZeroMQ**), **perceptrones IA** en **FastAPI**, app móvil/web y simulador de hardware sin sensores físicos. | `FastAPI` `MQTT` `YOLOv8` `ZeroMQ` `Arduino` `React Native` `TypeScript` `Docker` | [![CI](https://github.com/Crayo0n/BarberiaIoT/actions/workflows/ci.yml/badge.svg)](https://github.com/Crayo0n/BarberiaIoT/actions/workflows/ci.yml) |
+| **[Priority-Pulse](https://github.com/Crayo0n/Priority-Pulse)** | Plataforma distribuida de productividad gamificada con arquitectura multi-servicio (API + paneles web + app móvil), alta disponibilidad mediante **HAProxy** y monitoreo de métricas con **Prometheus + Grafana**. | `FastAPI` `Flask` `Laravel` `React Native` `PostgreSQL` `HAProxy` `Prometheus` `Grafana` `Docker` | [![CI](https://github.com/Crayo0n/Priority-Pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/Crayo0n/Priority-Pulse/actions/workflows/ci.yml) |
+| **[Coffee-Code](https://github.com/Crayo0n/Coffee-Code)** | Sistema POS y gestión operativa para cafetería: API transaccional con **RBAC + JWT**, panel administrativo de **BI en Flask** y app móvil multi-rol (Mesero, Cocina, Caja) en **Expo**. | `FastAPI` `PostgreSQL` `SQLAlchemy` `Flask` `React Native` `Expo` `Docker` | [![CI](https://github.com/Crayo0n/Coffee-Code/actions/workflows/ci.yml/badge.svg)](https://github.com/Crayo0n/Coffee-Code/actions/workflows/ci.yml) |
 
-</p>
+### Otros proyectos
+- **[SportBooker](https://github.com/Crayo0n/SportBooker)** — Aplicación web para gestión y reservación de complejos y canchas deportivas (`Laravel 12`, `PHP 8.2`, `Tailwind CSS`).
+- **[MACUIN](https://github.com/Crayo0n/MACUIN)** — Plataforma multi-servicio de catálogo y pedidos de autopartes (`FastAPI`, `Laravel`, `Flask`, `PostgreSQL`, `Docker Compose`).
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg" alt="Laravel" width="40" />
+---
 
-</p>
+## Stack Tecnológico
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
+**Lenguajes**
 
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B_%2F_Arduino-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
+**Backend & APIs**
 
-</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
+**Frontend & Móvil**
 
-</p>
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-<p align="center">
-  <a href="https://github.com/Crayo0n">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Crayo0n&langs_count=8&layout=compact&theme=prussian&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+**Bases de Datos**
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="www.linkedin.com/in/mauricio-rodriguez-314774379">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://wa.me/3824111367292">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:mauricio28rd@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-## 💬 Quote
-> "La mejor forma de predecir el futuro es creándolo." – Peter Drucker
+**IoT, Visión Artificial & IA**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
+![MQTT](https://img.shields.io/badge/MQTT_%2F_Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white)
+![ZeroMQ](https://img.shields.io/badge/ZeroMQ-DF0000?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 
+**DevOps, Calidad & Herramientas**
 
+![Docker](https://img.shields.io/badge/Docker_%26_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+![HAProxy](https://img.shields.io/badge/HAProxy-106DA9?style=flat-square&logo=haproxy&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+---
+
+## Prácticas de Ingeniería
+
+- **Control de calidad automatizado:** suites de pruebas con **Pytest**, linting con **Ruff**, verificación estática con **TypeScript (`tsc --noEmit`)** e integración continua en **GitHub Actions**.
+- **Seguridad y configuración:** manejo de secretos y parámetros mediante variables de entorno (`.env.example`), autenticación con **bcrypt + JWT** y autorización **RBAC**.
+- **Reproducibilidad y documentación:** entornos autocontenidos con **Docker Compose** (con healthchecks), diagramas de arquitectura y guías claras de despliegue.
+
+---
+
+## Contacto
+
+Abierto a oportunidades como **Desarrollador Full Stack / Backend** y colaboraciones en proyectos de software, datos o IoT.
+
+- **LinkedIn:** [linkedin.com/in/mauricio-rodriguez-314774379](https://www.linkedin.com/in/mauricio-rodriguez-314774379)
+- **Correo:** [mauricio28rd@gmail.com](mailto:mauricio28rd@gmail.com)
